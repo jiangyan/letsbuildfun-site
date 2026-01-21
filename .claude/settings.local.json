@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(forfiles /P \"d:\\\\repo\\\\github\\\\letsbuildfun-site\\\\public\" /M logo.png /C \"cmd /c echo @fsize\")",
+      "Bash(npm install:*)",
+      "Bash(node -e:*)"
+    ]
+  }
+}

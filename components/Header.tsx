@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Cpu } from 'lucide-react'
+import Image from 'next/image'
 
 export default function Header() {
   return (
@@ -7,8 +7,8 @@ export default function Header() {
       <div className="container mx-auto px-6">
         <nav className="flex justify-between items-center">
           <div className="flex items-center space-x-2">
-            <Cpu className="h-8 w-8 text-[#25BDB0]" />
-            <span className="text-xl font-bold">Let&apos;s Build Fun</span>
+            <Image src="/logo.svg" alt="Lets Build Fun" width={36} height={36} />
+            <span className="text-xl font-bold">Lets Build Fun</span>
           </div>
           <nav>
             <ul className="flex space-x-6">

@@ -1,0 +1,39 @@
+# CLAUDE.md
+
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+
+## Build and Development Commands
+
+```bash
+npm run dev      # Start development server at http://localhost:3000
+npm run build    # Production build
+npm run start    # Start production server
+npm run lint     # Run ESLint
+```
+
+## Architecture
+
+This is a Next.js 14 marketing site using the App Router with React Server Components enabled.
+
+### Tech Stack
+- **Framework**: Next.js 14.2.x with App Router
+- **Styling**: Tailwind CSS with CSS variables for theming
+- **UI Components**: shadcn/ui (new-york style) with Radix UI primitives
+- **Icons**: Lucide React
+
+### Project Structure
+- `app/` - Next.js App Router pages and layouts
+- `components/` - Page-level components (Header, Hero, Features, CTA, Footer)
+- `components/ui/` - shadcn/ui components (Button, Card)
+- `lib/utils.ts` - `cn()` utility for merging Tailwind classes
+
+### Path Aliases
+- `@/*` maps to project root (configured in tsconfig.json)
+
+### Styling Conventions
+- Brand colors: `#1F3440` (dark teal), `#25BDB0` (accent teal)
+- Theme colors defined as CSS variables in `app/globals.css`
+- Use `cn()` from `@/lib/utils` for conditional class merging
+
+### Adding shadcn/ui Components
+Use: `npx shadcn@latest add <component-name>`
