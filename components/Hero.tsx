@@ -1,31 +1,63 @@
-import { Button } from "@/components/ui/button"
+'use client'
+
 import Image from "next/image"
+import { useTranslations } from 'next-intl'
+import { ArrowRight } from 'lucide-react'
+
+const DOCUEXTRACT_URL = "https://docuextract.howtobuild.app/"
 
 export default function Hero() {
+  const t = useTranslations('Hero')
+
   return (
     <section className="bg-gradient-to-br from-[#1F3440] via-[#234550] to-[#2C6566] text-white py-24">
       <div className="container mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
         <div className="md:w-1/2 mb-10 md:mb-0">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
-            Powerful AI Tools for Automotive Excellence
+            {t('title1')}<br className="hidden md:block" />
+            <span className="text-gradient-hero">{t('title2')}</span>
           </h1>
           <p className="text-lg md:text-xl mb-8 text-gray-200 leading-relaxed">
-            Empowering technicians and workshops with cutting-edge AI solutions for faster, more accurate diagnostics and repairs.
+            {t('subtitle')}
           </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Button variant="secondary" size="lg" className="text-lg px-8 py-6">
-              Get Started
-            </Button>
-            <Button variant="outline" size="lg" className="text-lg px-8 py-6 border-white text-white hover:bg-white hover:text-[#1F3440]">
-              Learn More
-            </Button>
+          <div className="flex flex-col sm:flex-row items-center gap-4">
+            <a
+              href={DOCUEXTRACT_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative inline-flex items-center gap-2 px-6 py-3 rounded-full
+                         bg-[#20AB9E]
+                         text-white font-semibold text-base
+                         transition-all duration-300
+                         hover:scale-[1.03]
+                         overflow-hidden
+                         animate-[btn-glow-pulse_3s_ease-in-out_infinite]
+                         hover:shadow-[0_0_35px_rgba(37,189,176,0.5),0_0_70px_rgba(32,171,158,0.3)]"
+            >
+              <span className="relative z-10 flex items-center gap-2.5">
+                {t('tryDocuExtract')}
+                <ArrowRight className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
+              </span>
+              {/* Shimmer sweep on hover */}
+              <span className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-700 bg-gradient-to-r from-transparent via-white/25 to-transparent pointer-events-none" />
+            </a>
+            <a
+              href="#features"
+              className="inline-flex items-center px-6 py-3 rounded-full
+                         text-base font-semibold text-white
+                         border border-white/30
+                         transition-all duration-300
+                         hover:bg-white hover:text-[#1F3440]"
+            >
+              {t('seeAllProducts')}
+            </a>
           </div>
         </div>
         <div className="md:w-1/2 flex justify-center">
           <div className="relative w-full max-w-[600px]">
             <Image
               src="/hero.png"
-              alt="Powerful AI Tools for Everyone - Database, Analytics, Workflow, and User Management"
+              alt="AI-powered document extraction and workflow automation tools"
               width={800}
               height={450}
               className="rounded-2xl shadow-2xl"

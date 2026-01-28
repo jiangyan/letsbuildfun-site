@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <!-- Abstract "LB" monogram with rounded shapes -->
+  <rect x="6" y="6" width="10" height="28" rx="5" fill="#25BDB0"/>
+  <rect x="6" y="24" width="18" height="10" rx="5" fill="#25BDB0" opacity="0.7"/>
+  <circle cx="30" cy="12" r="6" fill="#25BDB0" opacity="0.85"/>
+  <circle cx="30" cy="26" r="6" fill="#25BDB0" opacity="0.55"/>
+</svg>

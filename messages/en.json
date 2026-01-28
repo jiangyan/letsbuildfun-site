@@ -1,0 +1,472 @@
+{
+  "Header": {
+    "products": "Products",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "title1": "AI Tools That",
+    "title2": "Actually Get Work Done",
+    "subtitle": "Extract data from any document. Automate tedious workflows. Turn messy inputs into structured, actionable outputs — no PhD required.",
+    "tryDocuExtract": "Try DocuExtract",
+    "seeAllProducts": "See All Products"
+  },
+  "Features": {
+    "badge": "AI-Powered Product Suite",
+    "title": "Tools That Do the Heavy Lifting",
+    "subtitle": "From document extraction to workflow automation — practical AI tools built for real work, not demos.",
+    "live": "Live",
+    "comingSoon": "Coming Soon",
+    "tryDocuExtract": "Try DocuExtract",
+    "bottomHint": "More tools in the lab. We ship fast — follow us to stay in the loop.",
+    "flagship": {
+      "tagline": "Any Document → Structured Data Instantly",
+      "description": "Paste or upload any image or PDF — extract structured fields using AI Vision (text, tables, key values) with region selection for pinpoint accuracy. Supports custom templates and batch exports to Markdown/CSV.",
+      "highlights": {
+        "0": "AI Vision extraction from images & PDFs",
+        "1": "Region selection for pinpoint accuracy",
+        "2": "Custom templates & schema control",
+        "3": "Batch export to Markdown / CSV"
+      }
+    },
+    "products": {
+      "contractLens": {
+        "tagline": "Contracts → Risks & Redlines",
+        "description": "Upload a contract — extracts key terms (renewal, termination, liability cap, governing law, SLA, payment), flags missing clauses, and generates a \"questions to ask\" list."
+      },
+      "invoicePilot": {
+        "tagline": "Invoices → Bookkeeping-Ready Rows",
+        "description": "Batch upload PDFs and images — outputs CSV/QuickBooks-friendly fields (vendor, date, line items, tax, currency) with duplicate detection."
+      },
+      "resumeRadar": {
+        "tagline": "Resumes → Ranked Shortlist",
+        "description": "Upload a folder of resumes — normalizes into a consistent schema (skills, years, projects, education), ranks against a job description, and exports to ATS spreadsheets."
+      },
+      "formFiller": {
+        "tagline": "Documents → Autofill Any Form",
+        "description": "Map fields once — tool fills future forms automatically from uploaded docs. Extraction meets field mapping for a huge time-saver."
+      },
+      "miniRag": {
+        "tagline": "Your Docs → Searchable Chat with Sources",
+        "description": "Upload docs — instant Q&A bot that answers with citations and a confidence/coverage meter. DocuExtract powers the ingestion pipeline."
+      },
+      "reviewMiner": {
+        "tagline": "Reviews → Actionable Insights",
+        "description": "Connect Shopify, Amazon, or App Store reviews and tickets — clusters complaints into a \"top 10 issues\" dashboard with suggested fixes and trend tracking."
+      },
+      "browserTask": {
+        "tagline": "Portals → Automated Workflows",
+        "description": "\"Log in → download report → rename → upload → email.\" Build workflow templates with strict guardrails and dry-run preview. Automation you can audit."
+      },
+      "explainMess": {
+        "tagline": "Confusing Docs → Plain English",
+        "description": "Upload any confusing bill, government letter, insurance denial, or contract clause — get what it means, what to do next, deadlines, and a draft response letter."
+      }
+    }
+  },
+  "CTA": {
+    "title": "Ready to Stop Wrestling with Documents?",
+    "subtitle": "DocuExtract is live now. More tools are shipping fast. Get early access and help shape what we build next.",
+    "button": "Get Early Access"
+  },
+  "Footer": {
+    "tagline": "Practical AI tools that turn messy inputs into structured, actionable outputs.",
+    "products": "Products",
+    "moreProducts": "More Products",
+    "legal": "Legal",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "cookiePolicy": "Cookie Policy",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookies": "Cookies",
+    "allRightsReserved": "All rights reserved."
+  },
+  "LanguageSwitcher": {
+    "en": "English",
+    "zh": "中文",
+    "ja": "日本語"
+  },
+  "PrivacyPolicy": {
+    "meta": {
+      "title": "Privacy Policy - Let's Build Fun, Inc.",
+      "description": "Privacy Policy for Let's Build Fun, Inc."
+    },
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: January 2025",
+    "sections": {
+      "introduction": {
+        "title": "1. Introduction",
+        "body": "Lets Build Fun, Inc. (\"Company,\" \"we,\" \"us,\" or \"our\") respects your privacy and is committed to protecting your personal data. This privacy policy explains how we collect, use, disclose, and safeguard your information when you use our services."
+      },
+      "information": {
+        "title": "2. Information We Collect",
+        "personalTitle": "Personal Information",
+        "personalItems": [
+          "Name and contact information (email address, phone number)",
+          "Account credentials",
+          "Billing information and payment details",
+          "Company/organization information"
+        ],
+        "autoTitle": "Automatically Collected Information",
+        "autoItems": [
+          "IP address and device information",
+          "Browser type and version",
+          "Usage data and analytics",
+          "Cookies and similar tracking technologies"
+        ]
+      },
+      "use": {
+        "title": "3. How We Use Your Information",
+        "items": [
+          "To provide and maintain our services",
+          "To process transactions and send related information",
+          "To send administrative information and updates",
+          "To respond to inquiries and provide customer support",
+          "To improve our services and develop new features",
+          "To comply with legal obligations"
+        ]
+      },
+      "sharing": {
+        "title": "4. Information Sharing",
+        "intro": "We may share your information with:",
+        "items": [
+          "Service providers who assist in our operations",
+          "Business partners with your consent",
+          "Legal authorities when required by law",
+          "Successors in the event of a merger or acquisition"
+        ]
+      },
+      "retention": {
+        "title": "5. Data Retention",
+        "body": "We retain your personal data only for as long as necessary to fulfill the purposes outlined in this policy, unless a longer retention period is required by law. When data is no longer needed, we will securely delete or anonymize it."
+      },
+      "rights": {
+        "title": "6. Your Rights",
+        "intro": "Depending on your location, you may have the right to:",
+        "items": [
+          "Access the personal data we hold about you",
+          "Request correction of inaccurate data",
+          "Request deletion of your data",
+          "Object to or restrict processing of your data",
+          "Data portability",
+          "Withdraw consent at any time"
+        ],
+        "californiaLabel": "California Residents:",
+        "californiaText": "Under CCPA, you have the right to know what personal information we collect, request deletion, and opt-out of the sale of personal information. We do not sell personal information."
+      },
+      "security": {
+        "title": "7. Security",
+        "body": "We implement appropriate technical and organizational measures to protect your personal data against unauthorized access, alteration, disclosure, or destruction. However, no method of transmission over the Internet is 100% secure."
+      },
+      "children": {
+        "title": "8. Children's Privacy",
+        "body": "Our services are not directed to individuals under 16. We do not knowingly collect personal information from children. If you become aware that a child has provided us with personal data, please contact us."
+      },
+      "changes": {
+        "title": "9. Changes to This Policy",
+        "body": "We may update this privacy policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the \"Last updated\" date."
+      },
+      "contact": {
+        "title": "10. Contact Us",
+        "intro": "If you have questions about this Privacy Policy or our data practices, please contact us at:",
+        "company": "Lets Build Fun, Inc.",
+        "email": "Email: privacy@letsbuild.fun",
+        "address": "Address: 1111B S Governors Ave STE 25259, Dover, DE 19904"
+      }
+    }
+  },
+  "TermsOfService": {
+    "meta": {
+      "title": "Terms of Service - Let's Build Fun, Inc.",
+      "description": "Terms of Service for Let's Build Fun, Inc."
+    },
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: January 2025",
+    "sections": {
+      "acceptance": {
+        "title": "1. Acceptance of Terms",
+        "body": "By accessing or using the services provided by Lets Build Fun, Inc. (\"Company,\" \"we,\" \"us,\" or \"our\"), you agree to be bound by these Terms of Service (\"Terms\"). If you do not agree to these Terms, please do not use our services."
+      },
+      "description": {
+        "title": "2. Description of Services",
+        "body": "Lets Build Fun, Inc. provides AI-powered document extraction and workflow automation solutions, including but not limited to document parsing, data extraction, template management, and batch processing (\"Services\")."
+      },
+      "registration": {
+        "title": "3. Account Registration",
+        "intro": "To access certain features, you may need to create an account. You agree to:",
+        "items": [
+          "Provide accurate and complete information",
+          "Maintain the security of your account credentials",
+          "Notify us immediately of any unauthorized access",
+          "Be responsible for all activities under your account"
+        ]
+      },
+      "subscription": {
+        "title": "4. Subscription and Payment",
+        "billingLabel": "Billing:",
+        "billingText": "Subscription fees are billed in advance on a recurring basis (monthly or annually). You authorize us to charge your payment method for all applicable fees.",
+        "autoRenewalLabel": "Auto-Renewal:",
+        "autoRenewalText": "Subscriptions automatically renew unless you cancel before the renewal date. You may cancel at any time through your account settings.",
+        "refundsLabel": "Refunds:",
+        "refundsText": "Refunds are provided in accordance with our refund policy. Generally, fees are non-refundable except as required by law or as explicitly stated."
+      },
+      "acceptableUse": {
+        "title": "5. Acceptable Use",
+        "intro": "You agree not to:",
+        "items": [
+          "Use the Services for any unlawful purpose",
+          "Attempt to gain unauthorized access to our systems",
+          "Interfere with or disrupt the Services",
+          "Reverse engineer or decompile any part of the Services",
+          "Share account credentials with unauthorized parties",
+          "Use the Services to transmit malware or harmful content",
+          "Resell or redistribute the Services without authorization"
+        ]
+      },
+      "intellectualProperty": {
+        "title": "6. Intellectual Property",
+        "body": "All content, features, and functionality of our Services, including but not limited to software, text, graphics, logos, and trademarks, are owned by Lets Build Fun, Inc. and are protected by intellectual property laws. You may not copy, modify, distribute, or create derivative works without our express written consent."
+      },
+      "disclaimer": {
+        "title": "7. Disclaimer of Warranties",
+        "body1": "THE SERVICES ARE PROVIDED \"AS IS\" AND \"AS AVAILABLE\" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.",
+        "body2": "Our AI-powered tools are intended to assist users and should not replace professional judgment. We do not guarantee the accuracy or completeness of extraction results."
+      },
+      "limitation": {
+        "title": "8. Limitation of Liability",
+        "body1": "TO THE MAXIMUM EXTENT PERMITTED BY LAW, LETS BUILD FUN, INC. SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO LOSS OF PROFITS, DATA, OR USE, ARISING OUT OF OR RELATED TO YOUR USE OF THE SERVICES.",
+        "body2": "OUR TOTAL LIABILITY SHALL NOT EXCEED THE AMOUNT YOU PAID US IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM."
+      },
+      "indemnification": {
+        "title": "9. Indemnification",
+        "body": "You agree to indemnify and hold harmless Lets Build Fun, Inc. and its officers, directors, employees, and agents from any claims, damages, losses, or expenses arising from your use of the Services or violation of these Terms."
+      },
+      "termination": {
+        "title": "10. Termination",
+        "body": "We may suspend or terminate your access to the Services at any time for any reason, including violation of these Terms. Upon termination, your right to use the Services will immediately cease. Provisions that by their nature should survive termination will survive."
+      },
+      "dispute": {
+        "title": "11. Dispute Resolution",
+        "governingLabel": "Governing Law:",
+        "governingText": "These Terms shall be governed by the laws of the State of Delaware, without regard to conflict of law principles.",
+        "arbitrationLabel": "Arbitration:",
+        "arbitrationText": "Any dispute arising from these Terms or your use of the Services shall be resolved through binding arbitration in accordance with the rules of the American Arbitration Association. You agree to waive your right to a jury trial and to participate in class actions."
+      },
+      "changes": {
+        "title": "12. Changes to Terms",
+        "body": "We reserve the right to modify these Terms at any time. We will provide notice of material changes by updating the \"Last updated\" date and, where appropriate, notifying you via email or through the Services. Continued use after changes constitutes acceptance."
+      },
+      "contact": {
+        "title": "13. Contact Information",
+        "intro": "For questions about these Terms, please contact us at:",
+        "company": "Lets Build Fun, Inc.",
+        "email": "Email: legal@letsbuild.fun",
+        "address": "Address: 1111B S Governors Ave STE 25259, Dover, DE 19904"
+      }
+    }
+  },
+  "CookiePolicy": {
+    "meta": {
+      "title": "Cookie Policy - Let's Build Fun, Inc.",
+      "description": "Cookie Policy for Let's Build Fun, Inc."
+    },
+    "title": "Cookie Policy",
+    "lastUpdated": "Last updated: January 2025",
+    "sections": {
+      "what": {
+        "title": "1. What Are Cookies",
+        "body": "Cookies are small text files that are stored on your device when you visit a website. They help websites remember your preferences, understand how you use the site, and improve your overall experience."
+      },
+      "use": {
+        "title": "2. How We Use Cookies",
+        "intro": "Lets Build Fun, Inc. uses cookies and similar technologies for the following purposes:",
+        "tableHeaders": {
+          "cookie": "Cookie",
+          "purpose": "Purpose",
+          "duration": "Duration"
+        },
+        "essential": {
+          "title": "Essential Cookies",
+          "body": "These cookies are necessary for the website to function properly. They enable core functionality such as security, authentication, and session management. You cannot opt out of these cookies.",
+          "rows": [
+            {
+              "cookie": "session_id",
+              "purpose": "User authentication",
+              "duration": "Session"
+            },
+            {
+              "cookie": "csrf_token",
+              "purpose": "Security protection",
+              "duration": "Session"
+            }
+          ]
+        },
+        "analytics": {
+          "title": "Analytics Cookies",
+          "body": "These cookies help us understand how visitors interact with our website by collecting and reporting information anonymously.",
+          "rows": [
+            {
+              "cookie": "_ga",
+              "purpose": "Google Analytics - visitor tracking",
+              "duration": "2 years"
+            },
+            {
+              "cookie": "_gid",
+              "purpose": "Google Analytics - session tracking",
+              "duration": "24 hours"
+            }
+          ]
+        },
+        "functional": {
+          "title": "Functional Cookies",
+          "body": "These cookies enable enhanced functionality and personalization, such as remembering your preferences and settings.",
+          "rows": [
+            {
+              "cookie": "preferences",
+              "purpose": "User preferences",
+              "duration": "1 year"
+            },
+            {
+              "cookie": "language",
+              "purpose": "Language preference",
+              "duration": "1 year"
+            }
+          ]
+        }
+      },
+      "thirdParty": {
+        "title": "3. Third-Party Cookies",
+        "intro": "We may use third-party services that set their own cookies, including:",
+        "items": [
+          {
+            "label": "Google Analytics",
+            "text": "For website analytics and performance monitoring"
+          },
+          {
+            "label": "Stripe",
+            "text": "For secure payment processing"
+          },
+          {
+            "label": "Intercom",
+            "text": "For customer support chat functionality"
+          }
+        ],
+        "outro": "These third parties have their own privacy policies governing how they use cookies."
+      },
+      "managing": {
+        "title": "4. Managing Cookies",
+        "intro": "You can control and manage cookies in several ways:",
+        "browserTitle": "Browser Settings",
+        "browserBody": "Most browsers allow you to block or delete cookies through their settings. Here are links to manage cookies in popular browsers:",
+        "browserLinks": {
+          "chrome": "Google Chrome",
+          "firefox": "Mozilla Firefox",
+          "safari": "Safari",
+          "edge": "Microsoft Edge"
+        },
+        "optOutTitle": "Opt-Out Tools",
+        "optOutText": "You can opt out of Google Analytics by installing the <link>Google Analytics Opt-out Browser Add-on</link>.",
+        "noteLabel": "Note:",
+        "noteText": "Disabling cookies may affect the functionality of our website and limit your ability to use certain features."
+      },
+      "updates": {
+        "title": "5. Updates to This Policy",
+        "body": "We may update this Cookie Policy from time to time to reflect changes in our practices or for operational, legal, or regulatory reasons. We will post any changes on this page with an updated revision date."
+      },
+      "contact": {
+        "title": "6. Contact Us",
+        "intro": "If you have questions about our use of cookies, please contact us at:",
+        "company": "Lets Build Fun, Inc.",
+        "email": "Email: privacy@letsbuild.fun",
+        "address": "Address: 1111B S Governors Ave STE 25259, Dover, DE 19904"
+      }
+    }
+  },
+  "About": {
+    "meta": {
+      "title": "About Us - Let's Build Fun, Inc.",
+      "description": "The story behind Lets Build Fun — one developer, real tools, built to help."
+    },
+    "title": "About Us",
+    "subtitle": "One person. Real tools. Built to actually help.",
+    "statusBadge": "Currently building & shipping",
+    "flipHint": "Click to flip",
+    "card": {
+      "name": "Jiang Yan",
+      "role": "Founder & Solo Developer",
+      "company": "Lets Build Fun, Inc.",
+      "location": "Dover, Delaware, USA",
+      "passions": ["programming", "building useful tools", "helping people"],
+      "stack": ["Next.js", "React", "TypeScript", "Python", "AI/ML"],
+      "status": "shipping fast",
+      "motto": "Build things that actually help."
+    },
+    "story": {
+      "title": "Hey, I'm Jiang Yan",
+      "p1": "One-person C Corp. No board, no investors — just me, a laptop, and real software that ships.",
+      "p2": "I build AI tools that save people real time on real tasks.",
+      "p3": "Not demos — actual products you can use today."
+    },
+    "valuesTitle": "What Drives Me",
+    "values": [
+      {
+        "icon": "code",
+        "title": "Love Building Things",
+        "description": "Programming isn't just my job — it's what I genuinely enjoy doing. I care about the craft, the details, and making things that work well."
+      },
+      {
+        "icon": "heart",
+        "title": "Help Real People",
+        "description": "Every tool I build starts with a simple question: will this actually save someone time and frustration? If the answer isn't a clear yes, I don't ship it."
+      },
+      {
+        "icon": "rocket",
+        "title": "Ship Fast, Ship Honest",
+        "description": "No hype, no buzzwords. I'd rather have one solid tool that works than ten half-baked products. When something is ready, I ship it. When it's not, I say so."
+      }
+    ],
+    "company": {
+      "title": "Company Details",
+      "nameLabel": "Company Name",
+      "typeLabel": "Entity Type",
+      "type": "C Corporation",
+      "locationLabel": "Registered In",
+      "focusLabel": "Focus",
+      "focus": "AI-powered document & workflow tools"
+    }
+  },
+  "Contact": {
+    "meta": {
+      "title": "Contact Us - Let's Build Fun, Inc.",
+      "description": "Get in touch with Lets Build Fun. We'd love to hear from you."
+    },
+    "title": "Get in Touch",
+    "subtitle": "Have a question, idea, or just want to say hi? I'd love to hear from you.",
+    "info": {
+      "title": "Contact Info",
+      "description": "Whether it's a product question, a feature request, or a partnership idea — don't hesitate to reach out. I read every message personally.",
+      "emailLabel": "Email",
+      "phoneLabel": "Phone",
+      "addressLabel": "Address"
+    },
+    "form": {
+      "title": "Send a Message",
+      "name": "Your Name",
+      "namePlaceholder": "John Doe",
+      "email": "Email Address",
+      "emailPlaceholder": "john@example.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "What's this about?",
+      "message": "Message",
+      "messagePlaceholder": "Tell me what's on your mind...",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "successTitle": "Message Sent!",
+      "successMessage": "Thanks for reaching out. I'll get back to you as soon as I can.",
+      "sendAnother": "Send another message",
+      "errorMessage": "Something went wrong. Please try again or email me directly."
+    }
+  }
+}

@@ -1,0 +1,472 @@
+{
+  "Header": {
+    "products": "产品",
+    "about": "关于",
+    "contact": "联系"
+  },
+  "Hero": {
+    "title1": "AI 工具，",
+    "title2": "真正帮你搞定工作",
+    "subtitle": "从任何文档中提取数据，自动化繁琐流程，将杂乱的输入转化为结构化、可操作的输出——无需技术背景。",
+    "tryDocuExtract": "试用 DocuExtract",
+    "seeAllProducts": "查看全部产品"
+  },
+  "Features": {
+    "badge": "AI 驱动产品套件",
+    "title": "让工具替你扛起重活",
+    "subtitle": "从文档提取到流程自动化——为实际工作打造的 AI 工具，不只是演示。",
+    "live": "已上线",
+    "comingSoon": "即将推出",
+    "tryDocuExtract": "试用 DocuExtract",
+    "bottomHint": "更多工具正在研发中。我们发布很快——关注我们获取最新动态。",
+    "flagship": {
+      "tagline": "任何文档 → 结构化数据，即时输出",
+      "description": "粘贴或上传任何图片或 PDF——使用 AI 视觉提取结构化字段（文本、表格、关键值），支持区域选择精确定位，自定义模板，批量导出为 Markdown/CSV。",
+      "highlights": {
+        "0": "AI 视觉提取图片和 PDF",
+        "1": "区域选择精确定位",
+        "2": "自定义模板和结构控制",
+        "3": "批量导出 Markdown / CSV"
+      }
+    },
+    "products": {
+      "contractLens": {
+        "tagline": "合同 → 风险与标注",
+        "description": "上传合同——提取关键条款（续约、终止、责任上限、管辖法律、SLA、付款），标记缺失条款，生成「待确认问题」清单。"
+      },
+      "invoicePilot": {
+        "tagline": "发票 → 记账就绪的行数据",
+        "description": "批量上传 PDF 和图片——输出 CSV/QuickBooks 兼容字段（供应商、日期、明细、税额、币种），支持重复检测。"
+      },
+      "resumeRadar": {
+        "tagline": "简历 → 排名候选名单",
+        "description": "上传简历文件夹——标准化为统一结构（技能、年限、项目、教育），根据职位描述排名，导出至 ATS 表格。"
+      },
+      "formFiller": {
+        "tagline": "文档 → 自动填写任何表单",
+        "description": "只需映射一次字段——工具自动从上传的文档中填写后续表单。提取加字段映射，节省大量时间。"
+      },
+      "miniRag": {
+        "tagline": "你的文档 → 可搜索的 AI 问答",
+        "description": "上传文档——即刻获得一个带引用和置信度/覆盖率指标的 AI 问答机器人。由 DocuExtract 驱动数据处理管道。"
+      },
+      "reviewMiner": {
+        "tagline": "评价 → 可操作的洞察",
+        "description": "连接 Shopify、Amazon 或应用商店评价和工单——将投诉聚类为「前 10 问题」看板，并提供修复建议和趋势追踪。"
+      },
+      "browserTask": {
+        "tagline": "后台系统 → 自动化工作流",
+        "description": "「登录 → 下载报告 → 重命名 → 上传 → 发邮件。」构建工作流模板，严格管控，支持预览。可审计的自动化。"
+      },
+      "explainMess": {
+        "tagline": "看不懂的文件 → 简单易懂",
+        "description": "上传任何看不懂的账单、政府信函、保险拒赔通知或合同条款——获得它的含义、下一步操作、截止日期和回复信函草稿。"
+      }
+    }
+  },
+  "CTA": {
+    "title": "还在和文档较劲？",
+    "subtitle": "DocuExtract 已上线。更多工具正在快速交付中。抢先体验，帮助我们决定下一步构建什么。",
+    "button": "抢先体验"
+  },
+  "Footer": {
+    "tagline": "实用的 AI 工具，将杂乱输入转化为结构化、可操作的输出。",
+    "products": "产品",
+    "moreProducts": "更多产品",
+    "legal": "法律",
+    "privacyPolicy": "隐私政策",
+    "termsOfService": "服务条款",
+    "cookiePolicy": "Cookie 政策",
+    "contact": "联系方式",
+    "privacy": "隐私",
+    "terms": "条款",
+    "cookies": "Cookies",
+    "allRightsReserved": "保留所有权利。"
+  },
+  "LanguageSwitcher": {
+    "en": "English",
+    "zh": "中文",
+    "ja": "日本語"
+  },
+  "PrivacyPolicy": {
+    "meta": {
+      "title": "隐私政策 - Let's Build Fun, Inc.",
+      "description": "Let's Build Fun, Inc. 的隐私政策"
+    },
+    "title": "隐私政策",
+    "lastUpdated": "最后更新：2025年1月",
+    "sections": {
+      "introduction": {
+        "title": "1. 引言",
+        "body": "Lets Build Fun, Inc.（“公司”、“我们”或“我们的”）尊重您的隐私并致力于保护您的个人数据。本隐私政策说明您在使用我们的服务时，我们如何收集、使用、披露和保护您的信息。"
+      },
+      "information": {
+        "title": "2. 我们收集的信息",
+        "personalTitle": "个人信息",
+        "personalItems": [
+          "姓名和联系方式（电子邮箱、电话号码）",
+          "账户凭据",
+          "账单信息和付款详情",
+          "公司/组织信息"
+        ],
+        "autoTitle": "自动收集的信息",
+        "autoItems": [
+          "IP 地址和设备信息",
+          "浏览器类型和版本",
+          "使用数据和分析",
+          "Cookie 和类似跟踪技术"
+        ]
+      },
+      "use": {
+        "title": "3. 我们如何使用您的信息",
+        "items": [
+          "提供并维护我们的服务",
+          "处理交易并发送相关信息",
+          "发送管理信息和更新",
+          "回复咨询并提供客户支持",
+          "改进服务并开发新功能",
+          "遵守法律义务"
+        ]
+      },
+      "sharing": {
+        "title": "4. 信息共享",
+        "intro": "我们可能会与以下对象共享您的信息：",
+        "items": [
+          "协助我们运营的服务提供商",
+          "经您同意的业务合作伙伴",
+          "法律要求时的执法或监管机构",
+          "合并或收购情况下的继任方"
+        ]
+      },
+      "retention": {
+        "title": "5. 数据保留",
+        "body": "我们仅在实现本政策所述目的所需的期限内保留您的个人数据，除非法律要求更长的保留期限。当数据不再需要时，我们将安全删除或匿名化。"
+      },
+      "rights": {
+        "title": "6. 您的权利",
+        "intro": "根据您所在地区，您可能享有以下权利：",
+        "items": [
+          "访问我们持有的您的个人数据",
+          "要求更正不准确的数据",
+          "要求删除您的数据",
+          "反对或限制对您的数据处理",
+          "数据可携带权",
+          "随时撤回同意"
+        ],
+        "californiaLabel": "加州居民：",
+        "californiaText": "根据 CCPA，您有权了解我们收集的个人信息、要求删除并选择退出个人信息的出售。我们不出售个人信息。"
+      },
+      "security": {
+        "title": "7. 安全",
+        "body": "我们采取适当的技术和组织措施保护您的个人数据免受未经授权的访问、更改、披露或破坏。然而，通过互联网传输的方法无法保证百分之百安全。"
+      },
+      "children": {
+        "title": "8. 儿童隐私",
+        "body": "我们的服务不面向 16 岁以下的个人。我们不会有意收集儿童的个人信息。如果您发现有儿童向我们提供了个人数据，请与我们联系。"
+      },
+      "changes": {
+        "title": "9. 政策变更",
+        "body": "我们可能会不时更新本隐私政策。我们将通过在本页面发布新政策并更新“最后更新”日期来通知您。"
+      },
+      "contact": {
+        "title": "10. 联系我们",
+        "intro": "如果您对本隐私政策或我们的数据实践有任何疑问，请通过以下方式联系我们：",
+        "company": "Lets Build Fun, Inc.",
+        "email": "邮箱: privacy@letsbuild.fun",
+        "address": "地址: 1111B S Governors Ave STE 25259, Dover, DE 19904"
+      }
+    }
+  },
+  "TermsOfService": {
+    "meta": {
+      "title": "服务条款 - Let's Build Fun, Inc.",
+      "description": "Let's Build Fun, Inc. 的服务条款"
+    },
+    "title": "服务条款",
+    "lastUpdated": "最后更新：2025年1月",
+    "sections": {
+      "acceptance": {
+        "title": "1. 接受条款",
+        "body": "通过访问或使用 Lets Build Fun, Inc.（“公司”、“我们”或“我们的”）提供的服务，您同意受本服务条款（“条款”）的约束。如果您不同意这些条款，请不要使用我们的服务。"
+      },
+      "description": {
+        "title": "2. 服务说明",
+        "body": "Lets Build Fun, Inc. 提供基于 AI 的文档抽取与工作流自动化解决方案，包括但不限于文档解析、数据抽取、模板管理和批处理（“服务”）。"
+      },
+      "registration": {
+        "title": "3. 账户注册",
+        "intro": "要访问某些功能，您可能需要创建账户。您同意：",
+        "items": [
+          "提供准确且完整的信息",
+          "维护账户凭据的安全",
+          "在发现任何未授权访问时立即通知我们",
+          "对您账户下的所有活动负责"
+        ]
+      },
+      "subscription": {
+        "title": "4. 订阅与付款",
+        "billingLabel": "计费:",
+        "billingText": "订阅费用按月或按年预付并定期计费。您授权我们向您的支付方式收取所有适用费用。",
+        "autoRenewalLabel": "自动续订:",
+        "autoRenewalText": "除非在续订日期前取消，订阅将自动续订。您可随时在账户设置中取消。",
+        "refundsLabel": "退款:",
+        "refundsText": "退款依据我们的退款政策提供。一般情况下，除法律要求或明确说明外，费用不予退还。"
+      },
+      "acceptableUse": {
+        "title": "5. 合理使用",
+        "intro": "您同意不进行以下行为：",
+        "items": [
+          "将服务用于任何非法目的",
+          "试图未经授权访问我们的系统",
+          "干扰或破坏服务",
+          "对服务的任何部分进行逆向工程或反编译",
+          "与未授权方共享账户凭据",
+          "利用服务传播恶意软件或有害内容",
+          "未经授权转售或再分发服务"
+        ]
+      },
+      "intellectualProperty": {
+        "title": "6. 知识产权",
+        "body": "我们服务的内容、功能和特性（包括但不限于软件、文本、图形、标识和商标）均归 Lets Build Fun, Inc. 所有，并受知识产权法保护。未经我们明确书面同意，您不得复制、修改、分发或制作衍生作品。"
+      },
+      "disclaimer": {
+        "title": "7. 免责声明",
+        "body1": "服务按“现状”和“可用性”提供，不提供任何明示或默示的保证，包括但不限于适销性、特定用途适用性和不侵权。",
+        "body2": "我们的 AI 工具旨在辅助用户，不应替代专业判断。我们不保证抽取结果的准确性或完整性。"
+      },
+      "limitation": {
+        "title": "8. 责任限制",
+        "body1": "在法律允许的最大范围内，Lets Build Fun, Inc. 对因您使用服务引起或相关的任何间接、附带、特殊、后果性或惩罚性损害不承担责任，包括但不限于利润、数据或使用的损失。",
+        "body2": "我们的总责任不超过您在提出索赔前十二（12）个月内向我们支付的金额。"
+      },
+      "indemnification": {
+        "title": "9. 赔偿",
+        "body": "您同意对因您使用服务或违反本条款而产生的任何索赔、损害、损失或费用，赔偿并使 Lets Build Fun, Inc. 及其管理人员、董事、员工和代理人免受损害。"
+      },
+      "termination": {
+        "title": "10. 终止",
+        "body": "我们可因任何原因（包括违反本条款）随时暂停或终止您对服务的访问。终止后，您使用服务的权利将立即停止。按其性质应在终止后继续有效的条款仍然有效。"
+      },
+      "dispute": {
+        "title": "11. 争议解决",
+        "governingLabel": "适用法律:",
+        "governingText": "本条款受美国特拉华州法律管辖，不考虑其冲突法原则。",
+        "arbitrationLabel": "仲裁:",
+        "arbitrationText": "因本条款或使用服务引起的任何争议，应根据美国仲裁协会的规则通过具有约束力的仲裁解决。您同意放弃陪审团审判权并放弃参加集体诉讼的权利。"
+      },
+      "changes": {
+        "title": "12. 条款变更",
+        "body": "我们保留随时修改本条款的权利。我们将通过更新“最后更新”日期并在适当情况下通过电子邮件或服务通知来告知重大变更。变更后继续使用即表示接受。"
+      },
+      "contact": {
+        "title": "13. 联系方式",
+        "intro": "如对本条款有任何疑问，请通过以下方式联系我们：",
+        "company": "Lets Build Fun, Inc.",
+        "email": "邮箱: legal@letsbuild.fun",
+        "address": "地址: 1111B S Governors Ave STE 25259, Dover, DE 19904"
+      }
+    }
+  },
+  "CookiePolicy": {
+    "meta": {
+      "title": "Cookie 政策 - Let's Build Fun, Inc.",
+      "description": "Let's Build Fun, Inc. 的 Cookie 政策"
+    },
+    "title": "Cookie 政策",
+    "lastUpdated": "最后更新：2025年1月",
+    "sections": {
+      "what": {
+        "title": "1. 什么是 Cookie",
+        "body": "Cookie 是您访问网站时存储在设备上的小型文本文件。它们帮助网站记住您的偏好、了解您如何使用网站并改善整体体验。"
+      },
+      "use": {
+        "title": "2. 我们如何使用 Cookie",
+        "intro": "Lets Build Fun, Inc. 出于以下目的使用 Cookie 和类似技术：",
+        "tableHeaders": {
+          "cookie": "Cookie",
+          "purpose": "目的",
+          "duration": "期限"
+        },
+        "essential": {
+          "title": "必要 Cookie",
+          "body": "这些 Cookie 对网站正常运行是必需的。它们支持安全、身份验证和会话管理等核心功能。您无法选择退出这些 Cookie。",
+          "rows": [
+            {
+              "cookie": "session_id",
+              "purpose": "用户身份验证",
+              "duration": "会话"
+            },
+            {
+              "cookie": "csrf_token",
+              "purpose": "安全防护",
+              "duration": "会话"
+            }
+          ]
+        },
+        "analytics": {
+          "title": "分析 Cookie",
+          "body": "这些 Cookie 通过匿名收集并报告信息，帮助我们了解访客如何与网站互动。",
+          "rows": [
+            {
+              "cookie": "_ga",
+              "purpose": "Google Analytics - 访客跟踪",
+              "duration": "2 年"
+            },
+            {
+              "cookie": "_gid",
+              "purpose": "Google Analytics - 会话跟踪",
+              "duration": "24 小时"
+            }
+          ]
+        },
+        "functional": {
+          "title": "功能 Cookie",
+          "body": "这些 Cookie 用于增强功能和个性化，例如记住您的偏好和设置。",
+          "rows": [
+            {
+              "cookie": "preferences",
+              "purpose": "用户偏好",
+              "duration": "1 年"
+            },
+            {
+              "cookie": "language",
+              "purpose": "语言偏好",
+              "duration": "1 年"
+            }
+          ]
+        }
+      },
+      "thirdParty": {
+        "title": "3. 第三方 Cookie",
+        "intro": "我们可能会使用设置自有 Cookie 的第三方服务，包括：",
+        "items": [
+          {
+            "label": "Google Analytics",
+            "text": "用于网站分析与性能监控"
+          },
+          {
+            "label": "Stripe",
+            "text": "用于安全支付处理"
+          },
+          {
+            "label": "Intercom",
+            "text": "用于客户支持聊天功能"
+          }
+        ],
+        "outro": "这些第三方拥有各自的隐私政策，规范其 Cookie 的使用。"
+      },
+      "managing": {
+        "title": "4. 管理 Cookie",
+        "intro": "您可以通过多种方式控制和管理 Cookie：",
+        "browserTitle": "浏览器设置",
+        "browserBody": "多数浏览器允许您在设置中阻止或删除 Cookie。以下是常见浏览器的管理链接：",
+        "browserLinks": {
+          "chrome": "Google Chrome",
+          "firefox": "Mozilla Firefox",
+          "safari": "Safari",
+          "edge": "Microsoft Edge"
+        },
+        "optOutTitle": "退出工具",
+        "optOutText": "您可以安装 <link>Google Analytics 退出浏览器插件</link> 来选择退出 Google Analytics。",
+        "noteLabel": "注意:",
+        "noteText": "禁用 Cookie 可能影响网站功能并限制您使用某些特性。"
+      },
+      "updates": {
+        "title": "5. 本政策的更新",
+        "body": "我们可能会不时更新本 Cookie 政策，以反映我们的实践或出于运营、法律或监管原因。我们会在本页面发布任何更改并更新修订日期。"
+      },
+      "contact": {
+        "title": "6. 联系我们",
+        "intro": "如果您对我们使用 Cookie 有任何疑问，请通过以下方式联系我们：",
+        "company": "Lets Build Fun, Inc.",
+        "email": "邮箱: privacy@letsbuild.fun",
+        "address": "地址: 1111B S Governors Ave STE 25259, Dover, DE 19904"
+      }
+    }
+  },
+  "About": {
+    "meta": {
+      "title": "关于我们 - Let's Build Fun, Inc.",
+      "description": "Lets Build Fun 背后的故事——一个开发者，真实的工具，为帮助他人而生。"
+    },
+    "title": "关于我们",
+    "subtitle": "一个人。真正的工具。为真正帮到你而造。",
+    "statusBadge": "正在构建和发布中",
+    "flipHint": "点击翻转",
+    "card": {
+      "name": "Jiang Yan",
+      "role": "创始人 & 独立开发者",
+      "company": "Lets Build Fun, Inc.",
+      "location": "美国特拉华州多佛",
+      "passions": ["编程", "打造实用工具", "帮助他人"],
+      "stack": ["Next.js", "React", "TypeScript", "Python", "AI/ML"],
+      "status": "快速交付中",
+      "motto": "做真正能帮到人的东西。"
+    },
+    "story": {
+      "title": "嘿，我是 Jiang Yan",
+      "p1": "一人公司。没有董事会，没有投资人——只有我、一台笔记本，和真正发布的软件。",
+      "p2": "我做的 AI 工具，帮人们在真实任务上省下真正的时间。",
+      "p3": "不是演示——是你今天就能用的产品。"
+    },
+    "valuesTitle": "我的信念",
+    "values": [
+      {
+        "icon": "code",
+        "title": "热爱造东西",
+        "description": "编程不仅仅是我的工作——它是我真心享受的事情。我在意技艺、细节，以及让事物真正好用。"
+      },
+      {
+        "icon": "heart",
+        "title": "帮助真实的人",
+        "description": "我做的每个工具都从一个简单的问题开始：这真的能帮别人省时间、减少烦恼吗？如果答案不是肯定的，我就不发布。"
+      },
+      {
+        "icon": "rocket",
+        "title": "快速发布，真诚发布",
+        "description": "不炒作，不玩概念。我宁愿有一个真正好用的工具，也不要十个半成品。准备好了就发布，没准备好就直说。"
+      }
+    ],
+    "company": {
+      "title": "公司信息",
+      "nameLabel": "公司名称",
+      "typeLabel": "企业类型",
+      "type": "C 型公司",
+      "locationLabel": "注册地",
+      "focusLabel": "专注方向",
+      "focus": "AI 驱动的文档与工作流工具"
+    }
+  },
+  "Contact": {
+    "meta": {
+      "title": "联系我们 - Let's Build Fun, Inc.",
+      "description": "联系 Lets Build Fun，我们很乐意听到您的声音。"
+    },
+    "title": "联系我们",
+    "subtitle": "有问题、想法，或者只是想打个招呼？我很想听到你的声音。",
+    "info": {
+      "title": "联系方式",
+      "description": "无论是产品问题、功能建议，还是合作想法——欢迎随时联系。我会亲自阅读每一条消息。",
+      "emailLabel": "邮箱",
+      "phoneLabel": "电话",
+      "addressLabel": "地址"
+    },
+    "form": {
+      "title": "发送消息",
+      "name": "您的姓名",
+      "namePlaceholder": "张三",
+      "email": "电子邮箱",
+      "emailPlaceholder": "zhangsan@example.com",
+      "subject": "主题",
+      "subjectPlaceholder": "关于什么？",
+      "message": "消息内容",
+      "messagePlaceholder": "告诉我你在想什么...",
+      "submit": "发送消息",
+      "sending": "发送中...",
+      "successTitle": "消息已发送！",
+      "successMessage": "感谢你的来信。我会尽快回复你。",
+      "sendAnother": "再发一条消息",
+      "errorMessage": "出了点问题。请重试或直接给我发邮件。"
+    }
+  }
+}

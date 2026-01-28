@@ -1,7 +1,13 @@
-import Link from 'next/link'
+'use client'
+
 import Image from 'next/image'
+import { Link } from '@/i18n/navigation'
+import { useTranslations } from 'next-intl'
+
+const DOCUEXTRACT_URL = "https://docuextract.howtobuild.app/"
 
 export default function Footer() {
+  const t = useTranslations('Footer')
   const currentYear = new Date().getFullYear()
 
   return (
@@ -14,27 +20,29 @@ export default function Footer() {
               <span className="text-lg font-bold">Lets Build Fun</span>
             </div>
             <p className="text-gray-300 text-sm">
-              Revolutionizing the automotive industry through innovative AI solutions.
+              {t('tagline')}
             </p>
           </div>
           <div>
-            <h3 className="text-lg font-semibold mb-4">Products</h3>
+            <h3 className="text-lg font-semibold mb-4">{t('products')}</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link href="#features" className="text-gray-300 hover:text-[#25BDB0]">AI Diagnosis</Link></li>
-              <li><Link href="#features" className="text-gray-300 hover:text-[#25BDB0]">Parts Query</Link></li>
-              <li><Link href="#features" className="text-gray-300 hover:text-[#25BDB0]">Labor Time App</Link></li>
+              <li><a href={DOCUEXTRACT_URL} target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-[#25BDB0]">DocuExtract</a></li>
+              <li><Link href="/#features" className="text-gray-300 hover:text-[#25BDB0]">ContractLens</Link></li>
+              <li><Link href="/#features" className="text-gray-300 hover:text-[#25BDB0]">InvoicePilot</Link></li>
+              <li><Link href="/#features" className="text-gray-300 hover:text-[#25BDB0]">ResumeRadar</Link></li>
+              <li><Link href="/#features" className="text-gray-300 hover:text-[#25BDB0]">{t('moreProducts')}</Link></li>
             </ul>
           </div>
           <div>
-            <h3 className="text-lg font-semibold mb-4">Legal</h3>
+            <h3 className="text-lg font-semibold mb-4">{t('legal')}</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/privacy" className="text-gray-300 hover:text-[#25BDB0]">Privacy Policy</Link></li>
-              <li><Link href="/terms" className="text-gray-300 hover:text-[#25BDB0]">Terms of Service</Link></li>
-              <li><Link href="/cookies" className="text-gray-300 hover:text-[#25BDB0]">Cookie Policy</Link></li>
+              <li><Link href="/privacy" className="text-gray-300 hover:text-[#25BDB0]">{t('privacyPolicy')}</Link></li>
+              <li><Link href="/terms" className="text-gray-300 hover:text-[#25BDB0]">{t('termsOfService')}</Link></li>
+              <li><Link href="/cookies" className="text-gray-300 hover:text-[#25BDB0]">{t('cookiePolicy')}</Link></li>
             </ul>
           </div>
           <div>
-            <h3 className="text-lg font-semibold mb-4">Contact</h3>
+            <h3 className="text-lg font-semibold mb-4">{t('contact')}</h3>
             <ul className="space-y-2 text-sm text-gray-300">
               <li>(404) 533-5559</li>
               <li>legal@letsbuild.fun</li>
@@ -45,11 +53,11 @@ export default function Footer() {
         </div>
         <div className="border-t border-gray-700 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
-            <p>&copy; {currentYear} Lets Build Fun, Inc. All rights reserved.</p>
+            <p>&copy; {currentYear} Lets Build Fun, Inc. {t('allRightsReserved')}</p>
             <div className="flex space-x-4 mt-4 md:mt-0">
-              <Link href="/privacy" className="hover:text-[#25BDB0]">Privacy</Link>
-              <Link href="/terms" className="hover:text-[#25BDB0]">Terms</Link>
-              <Link href="/cookies" className="hover:text-[#25BDB0]">Cookies</Link>
+              <Link href="/privacy" className="hover:text-[#25BDB0]">{t('privacy')}</Link>
+              <Link href="/terms" className="hover:text-[#25BDB0]">{t('terms')}</Link>
+              <Link href="/cookies" className="hover:text-[#25BDB0]">{t('cookies')}</Link>
             </div>
           </div>
         </div>

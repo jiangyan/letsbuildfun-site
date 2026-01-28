@@ -26,6 +26,7 @@ This is a Next.js 14 marketing site using the App Router with React Server Compo
 - `components/` - Page-level components (Header, Hero, Features, CTA, Footer)
 - `components/ui/` - shadcn/ui components (Button, Card)
 - `lib/utils.ts` - `cn()` utility for merging Tailwind classes
+- `messages/` - next-intl translation bundles (including Privacy/Terms/Cookies in EN/JA/ZH)
 
 ### Path Aliases
 - `@/*` maps to project root (configured in tsconfig.json)
@@ -37,3 +38,8 @@ This is a Next.js 14 marketing site using the App Router with React Server Compo
 
 ### Adding shadcn/ui Components
 Use: `npx shadcn@latest add <component-name>`
+
+### Dev Tools
+- **Profile Adjust Tool** (`/en/profile/adjust`): Interactive tool with two tabs:
+  - *Profile Image*: Drag to pan, scroll to zoom the circular profile photo crop
+  - *Text Position*: Drag two text boxes to position inscribed text on the laptop lid photo (outputs CSS values)
