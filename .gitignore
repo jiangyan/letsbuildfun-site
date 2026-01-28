@@ -34,3 +34,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# skills
+/.agents
+/.claude
+/.agent
+/.codex
+/.windsurf
+/.cursor
+/.gemini
+/.kiro
+/.opencode
+/.trae

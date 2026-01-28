@@ -71,7 +71,7 @@ export default function Features() {
             <Sparkles className="h-4 w-4 text-[#25BDB0]" />
             <span className="text-sm font-medium text-[#25BDB0]">{t('badge')}</span>
           </div>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+          <h2 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 tracking-tight">
             {t('title')}
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto text-lg">
@@ -97,7 +97,7 @@ export default function Features() {
                     <FileSearch className="h-6 w-6 text-[#25BDB0]" />
                   </div>
                   <div>
-                    <h3 className="text-xl lg:text-2xl font-bold text-white">DocuExtract</h3>
+                    <h3 className="font-display text-xl lg:text-2xl font-bold text-white tracking-tight">DocuExtract</h3>
                   </div>
                   <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-semibold uppercase tracking-wider bg-[#25BDB0]/20 text-[#25BDB0] border border-[#25BDB0]/30">
                     <span className="relative flex h-2 w-2">
@@ -203,7 +203,7 @@ export default function Features() {
                 </div>
 
                 {/* Content */}
-                <h3 className="text-lg font-semibold text-white mb-1 group-hover:text-[#25BDB0] transition-colors">
+                <h3 className="font-display text-lg font-semibold text-white mb-1 group-hover:text-[#25BDB0] transition-colors tracking-tight">
                   {productTitles[product.key]}
                 </h3>
                 <p className="text-[#25BDB0]/60 text-xs font-medium mb-3">{t(`products.${product.key}.tagline`)}</p>

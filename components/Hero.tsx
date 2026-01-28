@@ -13,11 +13,11 @@ export default function Hero() {
     <section className="bg-gradient-to-br from-[#1F3440] via-[#234550] to-[#2C6566] text-white py-24">
       <div className="container mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
         <div className="md:w-1/2 mb-10 md:mb-0">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+          <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight tracking-tight animate-fade-in-up">
             {t('title1')}<br className="hidden md:block" />
             <span className="text-gradient-hero">{t('title2')}</span>
           </h1>
-          <p className="text-lg md:text-xl mb-8 text-gray-200 leading-relaxed">
+          <p className="text-lg md:text-xl mb-8 text-gray-200 leading-relaxed animate-fade-in-up stagger-2">
             {t('subtitle')}
           </p>
           <div className="flex flex-col sm:flex-row items-center gap-4">

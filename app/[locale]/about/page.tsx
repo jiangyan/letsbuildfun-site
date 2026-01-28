@@ -73,7 +73,7 @@ export default function About() {
                     />
                   </div>
                 </div>
-                <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-4">{t('title')}</h1>
+                <h1 className="font-display text-3xl md:text-4xl lg:text-5xl font-bold mb-4 tracking-tight">{t('title')}</h1>
                 <p className="text-lg text-gray-300 mb-6">{t('subtitle')}</p>
                 <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#25BDB0]/10 border border-[#25BDB0]/20">
                   <span className="relative flex h-2.5 w-2.5">
@@ -112,7 +112,7 @@ export default function About() {
           <div className="absolute top-1/3 right-0 w-96 h-96 bg-[#25BDB0]/3 rounded-full blur-3xl" />
 
           <div className="container relative mx-auto px-6 max-w-4xl">
-            <h2 className="text-2xl md:text-3xl font-bold text-center mb-4 text-white">{t('valuesTitle')}</h2>
+            <h2 className="font-display text-2xl md:text-3xl font-bold text-center mb-4 text-white tracking-tight">{t('valuesTitle')}</h2>
             <p className="text-gray-400 text-center mb-12 max-w-xl mx-auto">Building with purpose, shipping with passion</p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -130,7 +130,7 @@ export default function About() {
                       <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-gradient-to-br from-[#25BDB0]/20 to-[#25BDB0]/5 border border-[#25BDB0]/20 mb-5 group-hover:scale-110 group-hover:border-[#25BDB0]/40 transition-all duration-300">
                         <Icon className="h-7 w-7 text-[#25BDB0]" />
                       </div>
-                      <h3 className="text-lg font-semibold text-white mb-3">{value.title}</h3>
+                      <h3 className="font-display text-lg font-semibold text-white mb-3 tracking-tight">{value.title}</h3>
                       <p className="text-gray-400 text-sm leading-relaxed">{value.description}</p>
                     </div>
                   </div>
@@ -161,7 +161,7 @@ export default function About() {
           <div className="absolute top-0 right-1/4 w-64 h-64 bg-[#25BDB0]/5 rounded-full blur-3xl" />
 
           <div className="container relative mx-auto px-6 max-w-3xl">
-            <h2 className="text-2xl font-bold mb-8 text-white text-center">{t('company.title')}</h2>
+            <h2 className="font-display text-2xl font-bold mb-8 text-white text-center tracking-tight">{t('company.title')}</h2>
             <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 text-sm">
                 <div>

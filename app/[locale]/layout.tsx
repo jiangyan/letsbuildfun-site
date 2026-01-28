@@ -1,10 +1,25 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
+import { Outfit, DM_Sans } from "next/font/google";
 import { NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import "../globals.css";
+
+// Display font - distinctive, modern, slightly geometric
+const outfit = Outfit({
+  subsets: ["latin"],
+  variable: "--font-display",
+  display: "swap",
+});
+
+// Body font - clean, readable, friendly
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  variable: "--font-body",
+  display: "swap",
+});
 
 const geistSans = localFont({
   src: "../fonts/GeistVF.woff",
@@ -39,7 +54,7 @@ export default async function LocaleLayout({ children, params }: Props) {
   return (
     <html lang={locale}>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={`${outfit.variable} ${dmSans.variable} ${geistSans.variable} ${geistMono.variable} antialiased font-body noise-overlay`}
       >
         <NextIntlClientProvider messages={messages}>
           {children}

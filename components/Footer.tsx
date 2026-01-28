@@ -17,14 +17,14 @@ export default function Footer() {
           <div>
             <div className="flex items-center space-x-2 mb-4">
               <Image src="/logo.svg" alt="Lets Build Fun" width={32} height={32} />
-              <span className="text-lg font-bold">Lets Build Fun</span>
+              <span className="font-display text-lg font-bold tracking-tight">Lets Build Fun</span>
             </div>
             <p className="text-gray-300 text-sm">
               {t('tagline')}
             </p>
           </div>
           <div>
-            <h3 className="text-lg font-semibold mb-4">{t('products')}</h3>
+            <h3 className="font-display text-lg font-semibold mb-4 tracking-tight">{t('products')}</h3>
             <ul className="space-y-2 text-sm">
               <li><a href={DOCUEXTRACT_URL} target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-[#25BDB0]">DocuExtract</a></li>
               <li><Link href="/#features" className="text-gray-300 hover:text-[#25BDB0]">ContractLens</Link></li>
@@ -34,7 +34,7 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <h3 className="text-lg font-semibold mb-4">{t('legal')}</h3>
+            <h3 className="font-display text-lg font-semibold mb-4 tracking-tight">{t('legal')}</h3>
             <ul className="space-y-2 text-sm">
               <li><Link href="/privacy" className="text-gray-300 hover:text-[#25BDB0]">{t('privacyPolicy')}</Link></li>
               <li><Link href="/terms" className="text-gray-300 hover:text-[#25BDB0]">{t('termsOfService')}</Link></li>
@@ -42,7 +42,7 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <h3 className="text-lg font-semibold mb-4">{t('contact')}</h3>
+            <h3 className="font-display text-lg font-semibold mb-4 tracking-tight">{t('contact')}</h3>
             <ul className="space-y-2 text-sm text-gray-300">
               <li>(404) 533-5559</li>
               <li>legal@letsbuild.fun</li>
