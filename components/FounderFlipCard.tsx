@@ -120,7 +120,7 @@ export default function FounderFlipCard({ card, story }: { card: CardData; story
                 </div>
                 <span className={`text-gray-400 text-xs ml-2 ${jetbrainsMono.className}`}>founder.json</span>
               </div>
-              <div className="text-gray-500 hover:text-[#25BDB0] transition-colors">
+              <div className="text-gray-500 hover:text-[var(--theme-accent)] transition-colors">
                 <FlipIcon className="w-5 h-5" />
               </div>
             </div>
@@ -176,7 +176,7 @@ export default function FounderFlipCard({ card, story }: { card: CardData; story
                 </div>
                 <span className={`text-gray-400 text-xs ml-2 ${jetbrainsMono.className}`}>story.md</span>
               </div>
-              <div className="text-gray-500 hover:text-[#25BDB0] transition-colors">
+              <div className="text-gray-500 hover:text-[var(--theme-accent)] transition-colors">
                 <FlipIcon className="w-5 h-5" />
               </div>
             </div>

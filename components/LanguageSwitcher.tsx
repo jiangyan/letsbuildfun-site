@@ -34,19 +34,19 @@ export default function LanguageSwitcher() {
     <div ref={ref} className="relative">
       <button
         onClick={() => setOpen(!open)}
-        className="flex items-center gap-1.5 text-gray-300 hover:text-[#25BDB0] transition-colors text-sm"
+        className="flex items-center gap-1.5 text-gray-300 hover:text-[var(--theme-accent)] transition-colors text-sm"
       >
         <Globe className="h-4 w-4" />
         <span>{t(locale)}</span>
       </button>
       {open && (
-        <div className="absolute right-0 top-full mt-2 bg-[#1F3440] border border-white/10 rounded-lg shadow-xl py-1 min-w-[120px] z-50">
+        <div className="absolute right-0 top-full mt-2 bg-[var(--theme-primary-dark)] border border-white/10 rounded-lg shadow-xl py-1 min-w-[120px] z-50">
           {locales.map((l) => (
             <button
               key={l}
               onClick={() => switchLocale(l)}
               className={`w-full text-left px-4 py-2 text-sm hover:bg-white/10 transition-colors ${
-                l === locale ? 'text-[#25BDB0]' : 'text-gray-300'
+                l === locale ? 'text-[var(--theme-accent)]' : 'text-gray-300'
               }`}
             >
               {t(l)}

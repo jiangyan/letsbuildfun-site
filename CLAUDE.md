@@ -40,6 +40,13 @@ This is a Next.js 14 marketing site using the App Router with React Server Compo
 Use: `npx shadcn@latest add <component-name>`
 
 ### Dev Tools
-- **Profile Adjust Tool** (`/en/profile/adjust`): Interactive tool with two tabs:
+- **Playground** (`/en/playground`): Interactive dev tool with three tabs:
+  - *Theme*: Select color themes to preview across the site (Ocean Teal, Midnight Violet, Ember Orange, Arctic Blue, Rose Gold, Forest Green). Changes persist in localStorage.
   - *Profile Image*: Drag to pan, scroll to zoom the circular profile photo crop
   - *Text Position*: Drag two text boxes to position inscribed text on the laptop lid photo (outputs CSS values)
+
+### Theme System
+- Theme colors are defined as CSS variables in `app/globals.css`
+- ThemeProvider context manages theme state (`components/ThemeProvider.tsx`)
+- Available themes: `ocean` (default), `violet`, `ember`, `arctic`, `rose`, `forest`
+- Components use CSS variables like `var(--theme-accent)`, `var(--theme-primary-dark)`, etc.

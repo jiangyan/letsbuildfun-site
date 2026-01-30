@@ -2,42 +2,226 @@
 
 import { useState, useRef, useEffect } from 'react'
 import Image from 'next/image'
+import { useTheme, themes, ThemeName } from '@/components/ThemeProvider'
+import { Check, Palette, Image as ImageIcon, Type, Sparkles } from 'lucide-react'
 
-type Tab = 'image' | 'text'
+type Tab = 'theme' | 'image' | 'text'
 
-export default function AdjustTools() {
-  const [activeTab, setActiveTab] = useState<Tab>('text')
+export default function Playground() {
+  const [activeTab, setActiveTab] = useState<Tab>('theme')
 
   return (
     <div className="min-h-screen bg-gray-900 text-white p-6">
-      <h1 className="text-2xl font-bold mb-4">Profile Adjust Tools</h1>
+      <div className="max-w-6xl mx-auto">
+        <div className="flex items-center gap-3 mb-2">
+          <div className="p-2 rounded-xl bg-gradient-to-br from-[var(--theme-accent)]/20 to-[var(--theme-accent)]/5 border border-[var(--theme-accent)]/20">
+            <Sparkles className="h-6 w-6 text-[var(--theme-accent)]" />
+          </div>
+          <h1 className="text-2xl font-bold">Playground</h1>
+        </div>
+        <p className="text-gray-500 text-sm mb-6">Dev tools for adjusting site visuals</p>
 
-      {/* Tabs */}
-      <div className="flex gap-2 mb-6">
-        <button
-          onClick={() => setActiveTab('image')}
-          className={`px-4 py-2 rounded-lg font-medium transition ${
-            activeTab === 'image'
-              ? 'bg-[#25BDB0] text-black'
-              : 'bg-gray-800 text-gray-400 hover:bg-gray-700'
-          }`}
-        >
-          Profile Image
-        </button>
-        <button
-          onClick={() => setActiveTab('text')}
-          className={`px-4 py-2 rounded-lg font-medium transition ${
-            activeTab === 'text'
-              ? 'bg-[#25BDB0] text-black'
-              : 'bg-gray-800 text-gray-400 hover:bg-gray-700'
-          }`}
-        >
-          Text Position
-        </button>
+        {/* Tabs */}
+        <div className="flex gap-2 mb-6">
+          <button
+            onClick={() => setActiveTab('theme')}
+            className={`flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition ${
+              activeTab === 'theme'
+                ? 'bg-[var(--theme-accent)] text-black'
+                : 'bg-gray-800 text-gray-400 hover:bg-gray-700'
+            }`}
+          >
+            <Palette className="h-4 w-4" />
+            Theme
+          </button>
+          <button
+            onClick={() => setActiveTab('image')}
+            className={`flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition ${
+              activeTab === 'image'
+                ? 'bg-[var(--theme-accent)] text-black'
+                : 'bg-gray-800 text-gray-400 hover:bg-gray-700'
+            }`}
+          >
+            <ImageIcon className="h-4 w-4" />
+            Profile Image
+          </button>
+          <button
+            onClick={() => setActiveTab('text')}
+            className={`flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition ${
+              activeTab === 'text'
+                ? 'bg-[var(--theme-accent)] text-black'
+                : 'bg-gray-800 text-gray-400 hover:bg-gray-700'
+            }`}
+          >
+            <Type className="h-4 w-4" />
+            Text Position
+          </button>
+        </div>
+
+        {activeTab === 'theme' && <ThemeSelector />}
+        {activeTab === 'image' && <ImageAdjuster />}
+        {activeTab === 'text' && <TextAdjuster />}
+      </div>
+    </div>
+  )
+}
+
+// ============ THEME SELECTOR ============
+function ThemeSelector() {
+  const { theme, setTheme } = useTheme()
+
+  return (
+    <>
+      <p className="text-gray-400 mb-6">
+        Select a color theme to preview across the entire site. Changes persist in your browser.
+      </p>
+
+      {/* Theme Grid */}
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
+        {themes.map((t) => {
+          const isActive = theme === t.name
+          return (
+            <button
+              key={t.name}
+              onClick={() => setTheme(t.name)}
+              className={`group relative p-5 rounded-2xl border-2 text-left transition-all duration-300 ${
+                isActive
+                  ? 'border-white bg-white/10 shadow-lg shadow-white/5'
+                  : 'border-white/10 bg-white/[0.02] hover:border-white/30 hover:bg-white/[0.05]'
+              }`}
+            >
+              {/* Active indicator */}
+              {isActive && (
+                <div className="absolute top-3 right-3 p-1 rounded-full bg-white">
+                  <Check className="h-4 w-4 text-gray-900" />
+                </div>
+              )}
+
+              {/* Color swatches */}
+              <div className="flex gap-2 mb-4">
+                <div
+                  className="w-12 h-12 rounded-xl shadow-lg border border-white/10"
+                  style={{ backgroundColor: t.colors.primary }}
+                  title="Primary"
+                />
+                <div
+                  className="w-12 h-12 rounded-xl shadow-lg border border-white/10"
+                  style={{ backgroundColor: t.colors.accent }}
+                  title="Accent"
+                />
+                <div
+                  className="w-12 h-12 rounded-xl shadow-lg border border-white/10"
+                  style={{ backgroundColor: t.colors.secondary }}
+                  title="Secondary"
+                />
+              </div>
+
+              {/* Theme info */}
+              <h3 className={`font-semibold text-lg mb-1 ${isActive ? 'text-white' : 'text-gray-200'}`}>
+                {t.label}
+                {t.name === 'ocean' && (
+                  <span className="ml-2 text-xs font-normal text-gray-500">(Default)</span>
+                )}
+              </h3>
+              <p className="text-sm text-gray-400 leading-relaxed">
+                {t.description}
+              </p>
+
+              {/* Preview bar */}
+              <div className="mt-4 h-2 rounded-full overflow-hidden flex">
+                <div className="flex-1" style={{ backgroundColor: t.colors.primary }} />
+                <div className="w-1/3" style={{ backgroundColor: t.colors.accent }} />
+                <div className="w-1/6" style={{ backgroundColor: t.colors.secondary }} />
+              </div>
+            </button>
+          )
+        })}
       </div>
 
-      {activeTab === 'image' ? <ImageAdjuster /> : <TextAdjuster />}
-    </div>
+      {/* Live Preview Section */}
+      <div className="rounded-2xl border border-white/10 overflow-hidden">
+        <div className="px-4 py-3 border-b border-white/10 bg-white/[0.02]">
+          <h3 className="font-semibold text-sm text-gray-300">Live Preview</h3>
+        </div>
+        <div className="p-6">
+          {/* Mini header preview */}
+          <div
+            className="rounded-xl p-4 mb-4 transition-colors duration-500"
+            style={{ backgroundColor: 'var(--theme-primary-dark)' }}
+          >
+            <div className="flex items-center justify-between">
+              <span className="font-semibold">Lets Build Fun</span>
+              <div className="flex gap-4 text-sm">
+                <span className="text-gray-400 hover:text-[var(--theme-accent)] cursor-pointer transition-colors">Products</span>
+                <span className="text-gray-400 hover:text-[var(--theme-accent)] cursor-pointer transition-colors">About</span>
+                <span className="text-gray-400 hover:text-[var(--theme-accent)] cursor-pointer transition-colors">Contact</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Mini hero preview */}
+          <div
+            className="rounded-xl p-6 mb-4 transition-all duration-500"
+            style={{
+              background: `linear-gradient(135deg, var(--theme-gradient-from), var(--theme-gradient-via), var(--theme-gradient-to))`
+            }}
+          >
+            <h2 className="text-xl font-bold mb-2">
+              AI tools that <span style={{ color: 'var(--theme-accent)' }}>actually work</span>
+            </h2>
+            <p className="text-gray-300 text-sm mb-4">We build AI solutions that save you real time.</p>
+            <div className="flex gap-3">
+              <button
+                className="px-4 py-2 rounded-full text-sm font-semibold text-black transition-all duration-300"
+                style={{ backgroundColor: 'var(--theme-accent)' }}
+              >
+                Try DocuExtract
+              </button>
+              <button className="px-4 py-2 rounded-full text-sm font-semibold border border-white/30 hover:bg-white hover:text-gray-900 transition-all">
+                Learn More
+              </button>
+            </div>
+          </div>
+
+          {/* Mini card preview */}
+          <div className="grid grid-cols-3 gap-3">
+            {['Product A', 'Product B', 'Product C'].map((name, i) => (
+              <div
+                key={i}
+                className="rounded-xl p-4 border transition-all duration-300"
+                style={{
+                  backgroundColor: 'rgba(255,255,255,0.03)',
+                  borderColor: 'rgba(var(--theme-accent-rgb), 0.2)'
+                }}
+              >
+                <div
+                  className="w-8 h-8 rounded-lg mb-3 flex items-center justify-center"
+                  style={{ backgroundColor: 'rgba(var(--theme-accent-rgb), 0.2)' }}
+                >
+                  <Sparkles className="h-4 w-4" style={{ color: 'var(--theme-accent)' }} />
+                </div>
+                <h4 className="font-semibold text-sm mb-1">{name}</h4>
+                <p className="text-xs text-gray-400">Description text here</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+
+      {/* CSS Variables output */}
+      <div className="mt-6 rounded-2xl border border-white/10 overflow-hidden">
+        <div className="px-4 py-3 border-b border-white/10 bg-white/[0.02]">
+          <h3 className="font-semibold text-sm text-gray-300">Current CSS Variables</h3>
+        </div>
+        <pre className="p-4 text-xs font-mono text-[var(--theme-accent)] overflow-x-auto">
+{`[data-theme="${theme}"] {
+  --theme-primary-dark: ${themes.find(t => t.name === theme)?.colors.primary};
+  --theme-accent: ${themes.find(t => t.name === theme)?.colors.accent};
+  --theme-secondary: ${themes.find(t => t.name === theme)?.colors.secondary};
+}`}
+        </pre>
+      </div>
+    </>
   )
 }
 
@@ -95,7 +279,7 @@ function ImageAdjuster() {
       <div className="flex gap-8 items-start">
         <div
           ref={containerRef}
-          className="relative w-[300px] h-[300px] rounded-full overflow-hidden border-4 border-[#25BDB0]/40 cursor-move"
+          className="relative w-[300px] h-[300px] rounded-full overflow-hidden border-4 border-[var(--theme-accent)]/40 cursor-move"
           onMouseDown={handleMouseDown}
           onWheel={handleWheel}
         >
@@ -118,7 +302,7 @@ function ImageAdjuster() {
           </div>
           <div>
             <h3 className="font-semibold mb-2">CSS Transform:</h3>
-            <pre className="bg-black/50 p-3 rounded text-[#25BDB0] text-xs break-all">
+            <pre className="bg-black/50 p-3 rounded text-[var(--theme-accent)] text-xs break-all">
               {cssTransform}
             </pre>
           </div>
@@ -318,13 +502,13 @@ font-size: ${size2}px`
       <div className="mt-6 max-w-2xl grid grid-cols-2 gap-4">
         <div>
           <h3 className="font-semibold mb-2 text-blue-400">Text 1 CSS:</h3>
-          <pre className="bg-black/50 p-3 rounded-lg text-xs font-mono text-[#25BDB0] whitespace-pre-wrap">
+          <pre className="bg-black/50 p-3 rounded-lg text-xs font-mono text-[var(--theme-accent)] whitespace-pre-wrap">
 {css1}
           </pre>
         </div>
         <div>
           <h3 className="font-semibold mb-2 text-orange-400">Text 2 CSS:</h3>
-          <pre className="bg-black/50 p-3 rounded-lg text-xs font-mono text-[#25BDB0] whitespace-pre-wrap">
+          <pre className="bg-black/50 p-3 rounded-lg text-xs font-mono text-[var(--theme-accent)] whitespace-pre-wrap">
 {css2}
           </pre>
         </div>

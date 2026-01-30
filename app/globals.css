@@ -5,6 +5,146 @@
 :root {
   --foreground-rgb: 0, 0, 0;
   --background-rgb: 255, 255, 255;
+
+  /* ── Theme Color System ── */
+  /* Primary dark (header, footer, hero background) */
+  --theme-primary-dark: #1F3440;
+  --theme-primary-dark-rgb: 31, 52, 64;
+
+  /* Primary gradient stops */
+  --theme-gradient-from: #1F3440;
+  --theme-gradient-via: #234550;
+  --theme-gradient-to: #2C6566;
+
+  /* Accent color (buttons, highlights, links) */
+  --theme-accent: #25BDB0;
+  --theme-accent-rgb: 37, 189, 176;
+  --theme-accent-light: #5EDECE;
+  --theme-accent-dark: #1A9B8F;
+  --theme-accent-hover: #20AB9E;
+
+  /* Secondary accent (highlights, badges) */
+  --theme-secondary: #EDBF43;
+  --theme-secondary-rgb: 237, 191, 67;
+
+  /* Features section gradient */
+  --theme-features-from: #1a2e38;
+  --theme-features-via: #1F3440;
+  --theme-features-to: #1a2e38;
+}
+
+/* ── Ocean Teal (Default) ── */
+[data-theme="ocean"] {
+  --theme-primary-dark: #1F3440;
+  --theme-primary-dark-rgb: 31, 52, 64;
+  --theme-gradient-from: #1F3440;
+  --theme-gradient-via: #234550;
+  --theme-gradient-to: #2C6566;
+  --theme-accent: #25BDB0;
+  --theme-accent-rgb: 37, 189, 176;
+  --theme-accent-light: #5EDECE;
+  --theme-accent-dark: #1A9B8F;
+  --theme-accent-hover: #20AB9E;
+  --theme-secondary: #EDBF43;
+  --theme-secondary-rgb: 237, 191, 67;
+  --theme-features-from: #1a2e38;
+  --theme-features-via: #1F3440;
+  --theme-features-to: #1a2e38;
+}
+
+/* ── Midnight Violet ── */
+[data-theme="violet"] {
+  --theme-primary-dark: #1a1625;
+  --theme-primary-dark-rgb: 26, 22, 37;
+  --theme-gradient-from: #1a1625;
+  --theme-gradient-via: #2d1f3d;
+  --theme-gradient-to: #3d2a5c;
+  --theme-accent: #a855f7;
+  --theme-accent-rgb: 168, 85, 247;
+  --theme-accent-light: #c084fc;
+  --theme-accent-dark: #7c3aed;
+  --theme-accent-hover: #9333ea;
+  --theme-secondary: #f472b6;
+  --theme-secondary-rgb: 244, 114, 182;
+  --theme-features-from: #150f1e;
+  --theme-features-via: #1a1625;
+  --theme-features-to: #150f1e;
+}
+
+/* ── Ember Orange ── */
+[data-theme="ember"] {
+  --theme-primary-dark: #1c1412;
+  --theme-primary-dark-rgb: 28, 20, 18;
+  --theme-gradient-from: #1c1412;
+  --theme-gradient-via: #2d1f1a;
+  --theme-gradient-to: #4a2c20;
+  --theme-accent: #f97316;
+  --theme-accent-rgb: 249, 115, 22;
+  --theme-accent-light: #fb923c;
+  --theme-accent-dark: #ea580c;
+  --theme-accent-hover: #ed8936;
+  --theme-secondary: #fbbf24;
+  --theme-secondary-rgb: 251, 191, 36;
+  --theme-features-from: #171110;
+  --theme-features-via: #1c1412;
+  --theme-features-to: #171110;
+}
+
+/* ── Arctic Blue ── */
+[data-theme="arctic"] {
+  --theme-primary-dark: #0f172a;
+  --theme-primary-dark-rgb: 15, 23, 42;
+  --theme-gradient-from: #0f172a;
+  --theme-gradient-via: #1e293b;
+  --theme-gradient-to: #1e3a5f;
+  --theme-accent: #3b82f6;
+  --theme-accent-rgb: 59, 130, 246;
+  --theme-accent-light: #60a5fa;
+  --theme-accent-dark: #2563eb;
+  --theme-accent-hover: #4f8ff7;
+  --theme-secondary: #06b6d4;
+  --theme-secondary-rgb: 6, 182, 212;
+  --theme-features-from: #0c1322;
+  --theme-features-via: #0f172a;
+  --theme-features-to: #0c1322;
+}
+
+/* ── Rose Gold ── */
+[data-theme="rose"] {
+  --theme-primary-dark: #1f1518;
+  --theme-primary-dark-rgb: 31, 21, 24;
+  --theme-gradient-from: #1f1518;
+  --theme-gradient-via: #2d1f24;
+  --theme-gradient-to: #4a2f38;
+  --theme-accent: #f43f5e;
+  --theme-accent-rgb: 244, 63, 94;
+  --theme-accent-light: #fb7185;
+  --theme-accent-dark: #e11d48;
+  --theme-accent-hover: #f65672;
+  --theme-secondary: #d4a574;
+  --theme-secondary-rgb: 212, 165, 116;
+  --theme-features-from: #1a1214;
+  --theme-features-via: #1f1518;
+  --theme-features-to: #1a1214;
+}
+
+/* ── Forest Green ── */
+[data-theme="forest"] {
+  --theme-primary-dark: #14231a;
+  --theme-primary-dark-rgb: 20, 35, 26;
+  --theme-gradient-from: #14231a;
+  --theme-gradient-via: #1a3025;
+  --theme-gradient-to: #234d35;
+  --theme-accent: #22c55e;
+  --theme-accent-rgb: 34, 197, 94;
+  --theme-accent-light: #4ade80;
+  --theme-accent-dark: #16a34a;
+  --theme-accent-hover: #2dd468;
+  --theme-secondary: #84cc16;
+  --theme-secondary-rgb: 132, 204, 22;
+  --theme-features-from: #101c15;
+  --theme-features-via: #14231a;
+  --theme-features-to: #101c15;
 }
 
 body {
@@ -54,8 +194,8 @@ body {
 
 /* Hero CTA — glowing gradient button */
 @keyframes btn-glow-pulse {
-  0%, 100% { box-shadow: 0 0 20px rgba(32, 171, 158, 0.3); }
-  50% { box-shadow: 0 0 30px rgba(32, 171, 158, 0.5); }
+  0%, 100% { box-shadow: 0 0 20px rgba(var(--theme-accent-rgb), 0.3); }
+  50% { box-shadow: 0 0 30px rgba(var(--theme-accent-rgb), 0.5); }
 }
 
 /* Hero showcase — floating layers */
@@ -64,14 +204,14 @@ body {
   50% { transform: translateY(-10px); }
 }
 
-/* Hero text gradient — teal shimmer */
+/* Hero text gradient — themed shimmer */
 .text-gradient-hero {
   background: linear-gradient(
     120deg,
-    #5EDECE 0%,
-    #1A9B8F 40%,
-    #5EDECE 70%,
-    #1A9B8F 100%
+    var(--theme-accent-light) 0%,
+    var(--theme-accent-dark) 40%,
+    var(--theme-accent-light) 70%,
+    var(--theme-accent-dark) 100%
   );
   background-size: 200%;
   -webkit-background-clip: text;
@@ -162,10 +302,10 @@ body {
 /* ── Glow pulse for CTAs ── */
 @keyframes glow-pulse {
   0%, 100% {
-    box-shadow: 0 0 20px rgba(37, 189, 176, 0.3), 0 0 40px rgba(37, 189, 176, 0.1);
+    box-shadow: 0 0 20px rgba(var(--theme-accent-rgb), 0.3), 0 0 40px rgba(var(--theme-accent-rgb), 0.1);
   }
   50% {
-    box-shadow: 0 0 30px rgba(37, 189, 176, 0.5), 0 0 60px rgba(37, 189, 176, 0.2);
+    box-shadow: 0 0 30px rgba(var(--theme-accent-rgb), 0.5), 0 0 60px rgba(var(--theme-accent-rgb), 0.2);
   }
 }
 
@@ -185,7 +325,7 @@ body {
   left: 0;
   width: 0;
   height: 2px;
-  background: linear-gradient(90deg, #25BDB0, #5EDECE);
+  background: linear-gradient(90deg, var(--theme-accent), var(--theme-accent-light));
   transition: width 0.3s ease;
 }
 

@@ -46,7 +46,7 @@ export default function CookiePolicy() {
     link: (chunks) => (
       <a
         href="https://tools.google.com/dlpage/gaoptout"
-        className="text-[#25BDB0] hover:underline"
+        className="text-[var(--theme-accent)] hover:underline"
         target="_blank"
         rel="noopener noreferrer"
       >
@@ -178,7 +178,7 @@ export default function CookiePolicy() {
                   <li key={link.key}>
                     <a
                       href={link.href}
-                      className="text-[#25BDB0] hover:underline"
+                      className="text-[var(--theme-accent)] hover:underline"
                       target="_blank"
                       rel="noopener noreferrer"
                     >

@@ -5,6 +5,7 @@ import { NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
+import { ThemeProvider } from '@/components/ThemeProvider';
 import "../globals.css";
 
 // Display font - distinctive, modern, slightly geometric
@@ -56,9 +57,11 @@ export default async function LocaleLayout({ children, params }: Props) {
       <body
         className={`${outfit.variable} ${dmSans.variable} ${geistSans.variable} ${geistMono.variable} antialiased font-body noise-overlay`}
       >
-        <NextIntlClientProvider messages={messages}>
-          {children}
-        </NextIntlClientProvider>
+        <ThemeProvider>
+          <NextIntlClientProvider messages={messages}>
+            {children}
+          </NextIntlClientProvider>
+        </ThemeProvider>
       </body>
     </html>
   );

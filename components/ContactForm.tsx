@@ -32,12 +32,12 @@ export default function ContactForm() {
   if (status === 'success') {
     return (
       <div className="text-center py-12">
-        <CheckCircle className="h-16 w-16 text-[#25BDB0] mx-auto mb-4" />
-        <h3 className="text-xl font-semibold text-[#1F3440] mb-2">{t('form.successTitle')}</h3>
+        <CheckCircle className="h-16 w-16 text-[var(--theme-accent)] mx-auto mb-4" />
+        <h3 className="text-xl font-semibold text-[var(--theme-primary-dark)] mb-2">{t('form.successTitle')}</h3>
         <p className="text-gray-600">{t('form.successMessage')}</p>
         <button
           onClick={() => setStatus('idle')}
-          className="mt-6 px-6 py-2 rounded-full text-sm font-medium text-[#25BDB0] border border-[#25BDB0] hover:bg-[#25BDB0]/10 transition-colors"
+          className="mt-6 px-6 py-2 rounded-full text-sm font-medium text-[var(--theme-accent)] border border-[var(--theme-accent)] hover:bg-[var(--theme-accent)]/10 transition-colors"
         >
           {t('form.sendAnother')}
         </button>
@@ -58,7 +58,7 @@ export default function ContactForm() {
             name="name"
             required
             className="w-full px-4 py-2.5 rounded-lg border border-gray-300 text-gray-900 text-sm
-                       focus:ring-2 focus:ring-[#25BDB0]/50 focus:border-[#25BDB0] outline-none transition-colors"
+                       focus:ring-2 focus:ring-[var(--theme-accent)]/50 focus:border-[var(--theme-accent)] outline-none transition-colors"
             placeholder={t('form.namePlaceholder')}
           />
         </div>
@@ -72,7 +72,7 @@ export default function ContactForm() {
             name="email"
             required
             className="w-full px-4 py-2.5 rounded-lg border border-gray-300 text-gray-900 text-sm
-                       focus:ring-2 focus:ring-[#25BDB0]/50 focus:border-[#25BDB0] outline-none transition-colors"
+                       focus:ring-2 focus:ring-[var(--theme-accent)]/50 focus:border-[var(--theme-accent)] outline-none transition-colors"
             placeholder={t('form.emailPlaceholder')}
           />
         </div>
@@ -88,7 +88,7 @@ export default function ContactForm() {
           name="subject"
           required
           className="w-full px-4 py-2.5 rounded-lg border border-gray-300 text-gray-900 text-sm
-                     focus:ring-2 focus:ring-[#25BDB0]/50 focus:border-[#25BDB0] outline-none transition-colors"
+                     focus:ring-2 focus:ring-[var(--theme-accent)]/50 focus:border-[var(--theme-accent)] outline-none transition-colors"
           placeholder={t('form.subjectPlaceholder')}
         />
       </div>
@@ -103,7 +103,7 @@ export default function ContactForm() {
           required
           rows={5}
           className="w-full px-4 py-2.5 rounded-lg border border-gray-300 text-gray-900 text-sm
-                     focus:ring-2 focus:ring-[#25BDB0]/50 focus:border-[#25BDB0] outline-none transition-colors resize-none"
+                     focus:ring-2 focus:ring-[var(--theme-accent)]/50 focus:border-[var(--theme-accent)] outline-none transition-colors resize-none"
           placeholder={t('form.messagePlaceholder')}
         />
       </div>
@@ -119,7 +119,7 @@ export default function ContactForm() {
         type="submit"
         disabled={status === 'sending'}
         className="inline-flex items-center gap-2 px-6 py-3 rounded-full
-                   bg-[#20AB9E] text-white font-semibold text-sm
+                   bg-[var(--theme-accent-hover)] text-white font-semibold text-sm
                    hover:scale-[1.02] transition-all duration-300
                    disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:scale-100"
       >
